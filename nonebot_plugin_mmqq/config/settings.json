@@ -1,0 +1,16 @@
+{
+    "ws_host": "127.0.0.1",
+    "ws_port": 8765,
+    "ws_path": "/mc",
+    "jwt_secret": "eqadwschatmmqq",
+    "jwt_algorithm": "HS256",
+    "default_mc_server_id": "250",
+    "qq_group_id": 1015567781,
+    "bridge_routes": [
+        {
+            "server_id": "250",
+            "qq_group_id": 1015567781,
+            "enabled": true
+        }
+    ]
+}
